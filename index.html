@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Areej Raza | Portfolio</title>
+  <meta name="description" content="Portfolio of Areej Raza — Software Engineering student at COMSATS University Islamabad (Lahore campus), exploring cybersecurity, OSINT, and applied algorithms." />
+  <meta property="og:title" content="Areej Raza | Portfolio" />
+  <meta property="og:description" content="Astronaut on a tiny Earth, exploring alien worlds. Projects, skills, education &amp; achievements of Areej Raza." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="stage" id="stage" data-section="home">
+    <!-- Atmospheric Starfield, Comets & Crystal Bloom -->
+    <div class="fx-layer" aria-hidden="true">
+      <canvas class="stars-canvas" id="starsCanvas"></canvas>
+      <div class="comet" id="comet"></div>
+      <div class="comet comet--small" id="comet2"></div>
+      <div class="comet comet--small" id="comet3"></div>
+      <div class="comet comet--small" id="comet4"></div>
+      <div class="comet comet--small" id="comet5"></div>
+      <div class="crystal-bloom crystal-bloom--1"></div>
+      <div class="crystal-bloom crystal-bloom--2"></div>
+      <div class="crystal-bloom crystal-bloom--3"></div>
+    </div>
+
+    <!-- Persistent Top-Left Return Icon -->
+    <div class="hud-top-left">
+      <button class="icon-btn" id="returnBtn" type="button" aria-label="Return or close panel" title="Return">
+        <img src="assets/images/icon-return.png" alt="Return" />
+      </button>
+    </div>
+
+    <!-- Persistent Top-Right Contact Link -->
+    <button class="hud-contact-link" id="openContactBtn" type="button">contact me</button>
+
+    <!-- Persistent Left Social Stack (GitHub & Email only) -->
+    <nav class="social-stack" aria-label="Social and contact links">
+      <a class="social-tile" href="https://github.com/x-AR2" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/>
+        </svg>
+      </a>
+      <a class="social-tile" href="mailto:sp25-bse-028@cuilahore.edu.pk" aria-label="Send email to Areej Raza" title="Email">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5.1 8-5.1V7H4zm16 10V9.7l-7.45 4.75a1 1 0 0 1-1.1 0L4 9.7V17h16z"/>
+        </svg>
+      </a>
+    </nav>
+
+    <!-- Section Navigation Dots -->
+    <div class="section-dots" role="tablist" aria-label="Portfolio sections">
+      <button class="section-dot is-active" type="button" data-goto="0" aria-label="Home section"></button>
+      <button class="section-dot" type="button" data-goto="1" aria-label="Skills section"></button>
+      <button class="section-dot" type="button" data-goto="2" aria-label="Projects section"></button>
+      <button class="section-dot" type="button" data-goto="3" aria-label="Education and Achievements section"></button>
+      <button class="section-dot" type="button" data-goto="4" aria-label="Quote section"></button>
+    </div>
+
+    <!-- Main Sections Track -->
+    <main class="sections-track" id="sectionsTrack">
+      <!-- 1. HOME -->
+      <section class="section section--home is-active" data-index="0" aria-label="Home">
+        <img class="bg-art parallax-bg" src="assets/images/bg-home.png" alt="Purple space with shooting star, translucent planets, and glowing pink crystals" />
+        <img class="fg-art parallax-fg" src="assets/images/fg-home.png" alt="Foreground stardust and cosmic particles" />
+        <div class="section-content">
+          <header class="home-header">
+            <div class="neon-heading-wrap">
+              <div class="neon-rule-row">
+                <div class="neon-rule"></div>
+                <span class="neon-rule-tag">A MESSAGE FROM EARTH</span>
+              </div>
+              <h1 class="neon-title">HELLO FELLOW GALAXY MEMBER</h1>
+              <div class="neon-rule-row">
+                <span class="neon-rule-tag">A MESSAGE FROM EARTH</span>
+                <div class="neon-rule"></div>
+              </div>
+            </div>
+
+            <div class="home-name-wrap">
+              <h2 class="neon-title neon-title--sub home-name-anim">I AM AREEJ RAZA</h2>
+              <p class="home-subtitle">
+                Software Engineering student at COMSATS University Islamabad (Lahore campus), cybersecurity and applied algorithms, Lahore, Pakistan.
+              </p>
+            </div>
+          </header>
+        </div>
+      </section>
+
+      <!-- 2. SKILLS -->
+      <section class="section section--skills" data-index="1" aria-label="My Skills">
+        <img class="bg-art parallax-bg" src="assets/images/bg-skills.png" loading="lazy" alt="Olive-green alien mushroom forest landscape" />
+        <img class="fg-art parallax-fg" src="assets/images/fg-skills.png" loading="lazy" alt="Floating alien spores and particles" />
+        <div class="section-content">
+          <header class="skills-header">
+            <div class="neon-heading-wrap">
+              <div class="neon-rule"></div>
+              <h2 class="neon-title">MY SKILLS</h2>
+              <div class="neon-rule"></div>
+            </div>
+          </header>
+
+          <div class="skills-stage">
+            <p class="skills-caption">Here is a list of some of my skills</p>
+            <div class="skills-marquee">
+              <div class="marquee-row marquee-row--left" id="skillsRow1" aria-label="Skills row 1"></div>
+              <div class="marquee-row marquee-row--right" id="skillsRow2" aria-label="Skills row 2"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. PROJECTS -->
+      <section class="section section--projects" data-index="2" aria-label="My Projects">
+        <img class="bg-art bg-art--projects parallax-bg" src="assets/images/bg-projects.png" loading="lazy" alt="Dark floating monoliths and alien rocks in deep space" />
+        <img class="fg-art parallax-fg" src="assets/images/fg-projects.png" loading="lazy" alt="Cosmic dust and particles" />
+        <div class="section-content">
+          <header class="center-title-wrap">
+            <div class="neon-heading-wrap">
+              <div class="neon-rule"></div>
+              <h2 class="neon-title">MY PROJECTS</h2>
+              <div class="neon-rule"></div>
+            </div>
+          </header>
+
+          <div class="projects-carousel-area" id="projectsCarouselArea">
+            <button class="tri-arrow tri-arrow--left" id="projPrevBtn" type="button" aria-label="Previous project">
+              <svg viewBox="0 0 28 46" aria-hidden="true"><polygon points="28,0 0,23 28,46"/></svg>
+            </button>
+            <div class="folders-row" id="foldersRow" role="listbox" aria-label="Projects list"></div>
+            <button class="tri-arrow tri-arrow--right" id="projNextBtn" type="button" aria-label="Next project">
+              <svg viewBox="0 0 28 46" aria-hidden="true"><polygon points="28,0 0,23 28,46"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. EDUCATION & ACHIEVEMENTS -->
+      <section class="section section--education" data-index="3" aria-label="Education and Achievements">
+        <img class="bg-art parallax-bg" src="assets/images/bg-education.png" loading="lazy" alt="Purple asteroid field and distant moons" />
+        <img class="fg-art parallax-fg" src="assets/images/fg-education.png" loading="lazy" alt="Starfield particles" />
+        <div class="section-content">
+          <header class="edu-header">
+            <div class="neon-heading-wrap">
+              <div class="neon-rule"></div>
+              <h2 class="neon-title">EDUCATION &amp; ACHIEVEMENTS</h2>
+              <div class="neon-rule"></div>
+            </div>
+          </header>
+
+          <div class="edu-carousel-area" id="eduCarouselArea">
+            <button class="tri-arrow tri-arrow--left" id="eduPrevBtn" type="button" aria-label="Previous slide">
+              <svg viewBox="0 0 28 46" aria-hidden="true"><polygon points="28,0 0,23 28,46"/></svg>
+            </button>
+            <div class="edu-slide-card" id="eduSlideCard"></div>
+            <button class="tri-arrow tri-arrow--right" id="eduNextBtn" type="button" aria-label="Next slide">
+              <svg viewBox="0 0 28 46" aria-hidden="true"><polygon points="28,0 0,23 28,46"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. QUOTE -->
+      <section class="section section--quote" data-index="4" aria-label="Quote">
+        <img class="bg-art bg-art--quote parallax-bg" src="assets/images/bg-education.png" loading="lazy" alt="Dark space asteroid field and moons" />
+        <img class="fg-art parallax-fg" src="assets/images/fg-education.png" loading="lazy" alt="Cosmic dust and starlight" />
+        <div class="section-content quote-stage">
+          <blockquote class="quote-text">"To Fly, you got to give up shit that weighs you down."</blockquote>
+        </div>
+      </section>
+    </main>
+
+    <!-- Persistent Bottom-Center Earth + Astronaut + CLICK TO OPEN -->
+    <div class="earth-anchor" id="earthAnchor">
+      <div class="earth-rotator" id="earthRotator">
+        <img class="earth-img" src="assets/images/earth.png" alt="Glowing Earth hemisphere in space" />
+      </div>
+      <div class="astronaut-wrap">
+        <img class="astronaut-img" id="astronautImg" src="assets/images/astro-home.png" alt="Astronaut sitting with laptop on Earth" />
+      </div>
+      <button class="click-open-btn" id="clickOpenBtn" type="button" aria-label="Click to open details">
+        <span class="bracket bracket--tl" aria-hidden="true"></span>
+        <span class="click-open-text">CLICK<br />TO OPEN</span>
+        <span class="bracket bracket--br" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <!-- Bottom-Left PRESS & Bottom-Right SCROLL Cues -->
+    <button class="hud-press" id="pressBtn" type="button" aria-label="Open current section or advance">PRESS</button>
+    <button class="hud-scroll" id="scrollBtn" type="button" aria-label="Scroll to next section">
+      <img src="assets/images/icon-scroll.png" alt="Scroll down" />
+    </button>
+
+    <!-- 5. CONTACT ME Separate View -->
+    <section class="contact-view" id="contactView" aria-label="Contact Me" aria-hidden="true">
+      <img class="bg-art parallax-bg" src="assets/images/bg-contact.png" loading="lazy" alt="Deep navy space ocean with cosmic whale and floating rocks" />
+      <header class="contact-header">
+        <div class="neon-heading-wrap">
+          <div class="neon-rule"></div>
+          <h2 class="neon-title">CONTACT ME</h2>
+          <div class="neon-rule"></div>
+        </div>
+        <button class="go-back-link" id="goBackBtn" type="button">&lt; go back</button>
+      </header>
+
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <label class="contact-label" for="contactEmail">email :</label>
+          <div class="contact-field-group">
+            <input
+              class="contact-input"
+              id="contactEmail"
+              type="email"
+              value="sp25-bse-028@cuilahore.edu.pk"
+              readonly
+            />
+            <button class="copy-btn" id="copyEmailBtn" type="button">Copy</button>
+          </div>
+
+          <label class="contact-label" for="contactSubject">subject :</label>
+          <input
+            class="contact-input"
+            id="contactSubject"
+            type="text"
+            placeholder="Mission subject..."
+            required
+          />
+
+          <label class="contact-label" for="contactContent">content :</label>
+          <textarea
+            class="contact-textarea"
+            id="contactContent"
+            placeholder="Write your message across the galaxy..."
+            required
+          ></textarea>
+
+          <div class="contact-submit-row">
+            <button class="lilac-btn" type="submit">Send Transmission</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Earth Detail Modal Panel -->
+    <div class="earth-modal-backdrop" id="earthModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+      <div class="earth-modal">
+        <span class="bracket bracket--tl" aria-hidden="true"></span>
+        <span class="bracket bracket--br" aria-hidden="true"></span>
+        <div class="modal-header">
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close panel">&times;</button>
+        </div>
+        <p class="modal-body" id="modalBody"></p>
+        <div class="modal-tags" id="modalTags"></div>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+
+    <!-- Subtle Film-Credit Footer (All Views) -->
+    <footer class="site-footer" aria-label="Credit">
+      <span>Directed by</span>
+      <span class="footer-title">MY BAD DECISIONS</span>
+    </footer>
+  </div>
+
+  <!-- Rocket Cursor & Small Burner Trail -->
+  <div class="rocket-cursor" id="rocketCursor" aria-hidden="true">
+    <img src="assets/images/rocket-cursor.svg" alt="" />
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
